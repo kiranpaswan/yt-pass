@@ -25,3 +25,4 @@ Fight 1 (Sir Nugget vs Toastzilla) should go out before Part 1, which continues 
 | Fri 27 Nov (Black Friday, extra upload) | [v16_pov_last_tv.mp4](videos/v16_pov_last_tv.mp4) | POV | POV: You're the Last TV on Black Friday 📺 |
 | Wed 2 Dec | [v17_cup_quiz.mp4](videos/v17_cup_quiz.mp4) | Quiz | Only 1% Know Which Cup Fills First 🥤 |
 | Thu 3 Dec | [v18_kitchen_wars_4.mp4](videos/v18_kitchen_wars_4.mp4) | Soap opera | The Kitchen Wars Part 4: Lord Leftover 🦃👑 |
+| Fri 4 Dec | [v19_kitchen_wars_5.mp4](videos/v19_kitchen_wars_5.mp4) | Soap opera | The Kitchen Wars Part 5: The Reheat 🦃🔥 |
