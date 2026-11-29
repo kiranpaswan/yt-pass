@@ -12,8 +12,7 @@ Numbered Part 1, Part 2, ... Each part 20 to 40 s, ends on a cliffhanger, starts
 | 2 | Next morning Sir Nugget visits Monk, who offers tea. Behind the fridge Toastzilla loads a toast missile and Ketchup takes aim; on "Ding" Monk pulls Nugget inside the microwave and the attack splats on the door. | Inside, Nugget thanks Monk... then asks why it's getting warm. The timer is counting down. |
 | 3 (finale) | Inside the microwave Monk says "Trust me. Ten more seconds" while Toastzilla and Ketchup bang on the door. On "Ding" out steps Crispy Nugget, golden and at full power: Ketchup can't stick to crispy, bounces off his shield, and Toastzilla runs for the outlet. Monk was on Nugget's side all along. | Arc ends: "The end... for now." (Next arc can start any time.) |
 | 4 (new arc: The Leftovers) | Nov 28, the night after Thanksgiving: the fridge opens and Lord Leftover (the turkey, foil cape, plastic-wrap crown) moves in, takes the top shelf and pushes the milk to the back. Ketchup likes him. Sir Nugget panics; Monk warns that leftovers get stronger when reheated. Toastzilla plugs back in. | Toastzilla: "Did somebody say... turkey sandwich?" Who rules the fridge? Part 5 tomorrow. |
-
-NEXT UP: The Kitchen Wars, Part 5 (Toastzilla vs Lord Leftover and Ketchup; does Monk reheat Lord Leftover?)
+| 5 (finale of The Leftovers) | Toastzilla comes for a turkey sandwich. Lord Leftover orders Ketchup to defend him, but the ketchup sizzles off Toastzilla's hot chrome. Monk lures Lord Leftover into the microwave ("Want to get stronger? Step inside"), but reheated turkey doesn't get stronger, it gets dry. He crawls off begging for gravy. | The milk takes back the top shelf and the crown. "The end, for now." |
 
 ## Tournament: "Who would win"
 Each fight ends with "Comment who fights next". Next fight = the most-requested matchup if the creator writes it here, otherwise pick one.

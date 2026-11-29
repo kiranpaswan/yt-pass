@@ -30,6 +30,7 @@ Short vertical videos (1080x1920) for YouTube Shorts / Reels / TikTok.
 | [v16_pov_last_tv.mp4](videos/v16_pov_last_tv.mp4) | POV first-person comedy | POV: You're the Last TV on Black Friday | 27 s | [vertical](thumbnails/v16_pov_last_tv_vertical.png) | [title + description](uploads/v16_pov_last_tv.md) |
 | [v17_cup_quiz.mp4](videos/v17_cup_quiz.mp4) | Brain rot quiz | Quiz: Which Cup Fills Up First? (answer: cup 5) | 25 s | [vertical](thumbnails/v17_cup_quiz_vertical.png) | [title + description](uploads/v17_cup_quiz.md) |
 | [v18_kitchen_wars_4.mp4](videos/v18_kitchen_wars_4.mp4) | Soap opera episode | Zero IQ Club: The Kitchen Wars, Part 4 (Lord Leftover) | 27 s | [vertical](thumbnails/v18_kitchen_wars_4_vertical.png) | [title + description](uploads/v18_kitchen_wars_4.md) |
+| [v19_kitchen_wars_5.mp4](videos/v19_kitchen_wars_5.mp4) | Soap opera episode | Zero IQ Club: The Kitchen Wars, Part 5 (The Reheat) | 28 s | [vertical](thumbnails/v19_kitchen_wars_5_vertical.png) | [title + description](uploads/v19_kitchen_wars_5.md) |
 
 ## Channel
 - Name: **Zero IQ Club**

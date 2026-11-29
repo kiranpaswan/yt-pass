@@ -547,3 +547,28 @@ Who rules the fridge: Lord Leftover or Toastzilla? 🦃🍞👇
 Playlist: The Kitchen Wars · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
 
 ---
+
+## 23. Zero IQ Club: The Kitchen Wars, Part 5 (The Reheat)
+
+Video: [videos/v19_kitchen_wars_5.mp4](videos/v19_kitchen_wars_5.mp4) · Thumbnails: [vertical](thumbnails/v19_kitchen_wars_5_vertical.png), [16:9](thumbnails/v19_kitchen_wars_5_16x9.png)
+
+**Title**
+```
+The Kitchen Wars Part 5: The Reheat 🦃🔥
+```
+
+**Description**
+```
+Toastzilla wants a turkey sandwich. Lord Leftover wants to get stronger. Microwave Monk has a plan. 🦃
+Spoiler: reheated turkey doesn't get stronger. It gets dry.
+#shorts #animation #funny #cartoon #leftovers
+```
+
+**Pinned comment**
+```
+Team Turkey, Team Toastzilla or Team Milk? 🥛👇
+```
+
+Playlist: The Kitchen Wars · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
+
+---
