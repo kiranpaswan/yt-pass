@@ -31,6 +31,7 @@ Short vertical videos (1080x1920) for YouTube Shorts / Reels / TikTok.
 | [v17_cup_quiz.mp4](videos/v17_cup_quiz.mp4) | Brain rot quiz | Quiz: Which Cup Fills Up First? (answer: cup 5) | 25 s | [vertical](thumbnails/v17_cup_quiz_vertical.png) | [title + description](uploads/v17_cup_quiz.md) |
 | [v18_kitchen_wars_4.mp4](videos/v18_kitchen_wars_4.mp4) | Soap opera episode | Zero IQ Club: The Kitchen Wars, Part 4 (Lord Leftover) | 27 s | [vertical](thumbnails/v18_kitchen_wars_4_vertical.png) | [title + description](uploads/v18_kitchen_wars_4.md) |
 | [v19_kitchen_wars_5.mp4](videos/v19_kitchen_wars_5.mp4) | Soap opera episode | Zero IQ Club: The Kitchen Wars, Part 5 (The Reheat) | 28 s | [vertical](thumbnails/v19_kitchen_wars_5_vertical.png) | [title + description](uploads/v19_kitchen_wars_5.md) |
+| [v20_regift_rating.mp4](videos/v20_regift_rating.mp4) | Rating on a scale that makes no sense | Rating Holiday Gifts by How Fast Grandma Will Regift Them | 28 s | [vertical](thumbnails/v20_regift_rating_vertical.png) | [title + description](uploads/v20_regift_rating.md) |
 
 ## Channel
 - Name: **Zero IQ Club**

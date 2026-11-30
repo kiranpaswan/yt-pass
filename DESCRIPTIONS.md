@@ -572,3 +572,28 @@ Team Turkey, Team Toastzilla or Team Milk? 🥛👇
 Playlist: The Kitchen Wars · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
 
 ---
+
+## 24. Rating Holiday Gifts by How Fast Grandma Will Regift Them
+
+Video: [videos/v20_regift_rating.mp4](videos/v20_regift_rating.mp4) · Thumbnails: [vertical](thumbnails/v20_regift_rating_vertical.png), [16:9](thumbnails/v20_regift_rating_16x9.png)
+
+**Title**
+```
+Rating Holiday Gifts by Regift Speed 🎁👵
+```
+
+**Description**
+```
+Socks? Regifted before you say thank you. Fruitcake? Regifted since 1998, never eaten. 🎁
+Grandma Gigabyte judges every gift... except one.
+#shorts #christmas #holidays #funny #animation
+```
+
+**Pinned comment**
+```
+What's the most regifted gift in YOUR family? 🎁👇
+```
+
+Playlist: Rated · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
+
+---
