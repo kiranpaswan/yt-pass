@@ -32,6 +32,7 @@ Short vertical videos (1080x1920) for YouTube Shorts / Reels / TikTok.
 | [v18_kitchen_wars_4.mp4](videos/v18_kitchen_wars_4.mp4) | Soap opera episode | Zero IQ Club: The Kitchen Wars, Part 4 (Lord Leftover) | 27 s | [vertical](thumbnails/v18_kitchen_wars_4_vertical.png) | [title + description](uploads/v18_kitchen_wars_4.md) |
 | [v19_kitchen_wars_5.mp4](videos/v19_kitchen_wars_5.mp4) | Soap opera episode | Zero IQ Club: The Kitchen Wars, Part 5 (The Reheat) | 28 s | [vertical](thumbnails/v19_kitchen_wars_5_vertical.png) | [title + description](uploads/v19_kitchen_wars_5.md) |
 | [v20_regift_rating.mp4](videos/v20_regift_rating.mp4) | Rating on a scale that makes no sense | Rating Holiday Gifts by How Fast Grandma Will Regift Them | 28 s | [vertical](thumbnails/v20_regift_rating_vertical.png) | [title + description](uploads/v20_regift_rating.md) |
+| [v21_light_war.mp4](videos/v21_light_war.mp4) | Storytime split-screen | Storytime: My Dad Started a Christmas Light War (dominoes) | 24 s | [vertical](thumbnails/v21_light_war_vertical.png) | [title + description](uploads/v21_light_war.md) |
 
 ## Channel
 - Name: **Zero IQ Club**
