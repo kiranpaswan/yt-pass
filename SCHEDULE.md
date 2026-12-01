@@ -27,3 +27,4 @@ Fight 1 (Sir Nugget vs Toastzilla) should go out before Part 1, which continues 
 | Thu 3 Dec | [v18_kitchen_wars_4.mp4](videos/v18_kitchen_wars_4.mp4) | Soap opera | The Kitchen Wars Part 4: Lord Leftover 🦃👑 |
 | Fri 4 Dec | [v19_kitchen_wars_5.mp4](videos/v19_kitchen_wars_5.mp4) | Soap opera | The Kitchen Wars Part 5: The Reheat 🦃🔥 |
 | Sat 5 Dec | [v20_regift_rating.mp4](videos/v20_regift_rating.mp4) | Rating | Rating Holiday Gifts by Regift Speed 🎁👵 |
+| Sun 6 Dec | [v21_light_war.mp4](videos/v21_light_war.mp4) | Storytime split-screen | My Dad Started a Christmas Light War 🎄💡 |
