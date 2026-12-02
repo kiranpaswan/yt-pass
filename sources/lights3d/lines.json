@@ -1,0 +1,9 @@
+[
+ ["N", "Why does one loose bulb turn off the whole string of Christmas lights?"],
+ ["N", "Most mini lights are wired in one long line. That's called a series."],
+ ["N", "Power has to flow through every bulb. Fifty bulbs at two and a half volts each add up to a hundred and twenty. A US outlet."],
+ ["R", "Just wire them side by side!"],
+ ["N", "Then every bulb needs the full hundred and twenty volts. Hotter, and pricier."],
+ ["N", "So each bulb hides a tiny wire, a shunt. When a bulb burns out, power goes around it."],
+ ["N", "Twist: a loose bulb has no shunt in the gap. And all fifty go dark."]
+]
