@@ -34,6 +34,7 @@ Short vertical videos (1080x1920) for YouTube Shorts / Reels / TikTok.
 | [v20_regift_rating.mp4](videos/v20_regift_rating.mp4) | Rating on a scale that makes no sense | Rating Holiday Gifts by How Fast Grandma Will Regift Them | 28 s | [vertical](thumbnails/v20_regift_rating_vertical.png) | [title + description](uploads/v20_regift_rating.md) |
 | [v21_light_war.mp4](videos/v21_light_war.mp4) | Storytime split-screen | Storytime: My Dad Started a Christmas Light War (dominoes) | 24 s | [vertical](thumbnails/v21_light_war_vertical.png) | [title + description](uploads/v21_light_war.md) |
 | [v22_lights_series.mp4](videos/v22_lights_series.mp4) | Why is X shaped/made like that | Why Does One Loose Bulb Kill the Whole String of Christmas Lights? | 32 s | [vertical](thumbnails/v22_lights_series_vertical.png) | [title + description](uploads/v22_lights_series.md) |
+| [v23_search_gifts.mp4](videos/v23_search_gifts.mp4) | What if hypothetical | What If Every Holiday Gift Came From Your Search History? | 28 s | [vertical](thumbnails/v23_search_gifts_vertical.png) | [title + description](uploads/v23_search_gifts.md) |
 
 ## Channel
 - Name: **Zero IQ Club**
