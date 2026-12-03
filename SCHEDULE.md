@@ -29,3 +29,4 @@ Fight 1 (Sir Nugget vs Toastzilla) should go out before Part 1, which continues 
 | Sat 5 Dec | [v20_regift_rating.mp4](videos/v20_regift_rating.mp4) | Rating | Rating Holiday Gifts by Regift Speed 🎁👵 |
 | Sun 6 Dec | [v21_light_war.mp4](videos/v21_light_war.mp4) | Storytime split-screen | My Dad Started a Christmas Light War 🎄💡 |
 | Mon 7 Dec | [v22_lights_series.mp4](videos/v22_lights_series.mp4) | Why is it like that (3D) | Why One Loose Bulb Kills ALL Your Christmas Lights 💡 |
+| Tue 8 Dec | [v23_search_gifts.mp4](videos/v23_search_gifts.mp4) | What if | What If Your Gifts Came From Your Search History? 🎁🔍 |
