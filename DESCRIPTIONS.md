@@ -672,3 +672,28 @@ What's the WORST gift your search history would get you? 🔍👇
 Playlist: What If · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
 
 ---
+
+## 28. Who Would Win, Fight 3: Captain Cornhole vs Moose Mower
+
+Video: [videos/v24_fight3.mp4](videos/v24_fight3.mp4) · Thumbnails: [vertical](thumbnails/v24_fight3_vertical.png), [16:9](thumbnails/v24_fight3_16x9.png)
+
+**Title**
+```
+Corn Pirate vs Lawnmower Moose: Who Wins? 🌽🦌
+```
+
+**Description**
+```
+Fight 3: Captain Cornhole's kernel cannon can't aim. Moose Mower can't turn left. 🌽
+One of them has a plan (it's a square).
+#shorts #whowouldwin #animation #funny #cartoon
+```
+
+**Pinned comment**
+```
+Who fights next? Drop the matchup 👇 (Wi-Fi Wendy vs Bubble Wrap Baby?)
+```
+
+Playlist: Who Would Win · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
+
+---
