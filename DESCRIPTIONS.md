@@ -697,3 +697,28 @@ Who fights next? Drop the matchup 👇 (Wi-Fi Wendy vs Bubble Wrap Baby?)
 Playlist: Who Would Win · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
 
 ---
+
+## 29. 100% Real Facts About Snow Days (not real)
+
+Video: [videos/v25_snow_facts.mp4](videos/v25_snow_facts.mp4) · Thumbnails: [vertical](thumbnails/v25_snow_facts_vertical.png), [16:9](thumbnails/v25_snow_facts_16x9.png)
+
+**Title**
+```
+100% Real Facts About Snow Days (not real) ❄️
+```
+
+**Description**
+```
+Snow days were invented in 1973 by a bus driver who refused to scrape his windshield. Snowmen are just tired clouds. 100% real facts (not real). ❄️
+Now flip your pajamas.
+#shorts #snowday #funny #animation #cursedfacts
+```
+
+**Pinned comment**
+```
+Do you flip your pajamas for a snow day? 🛌❄️ Drop a fake snow fact 👇
+```
+
+Playlist: Cursed Facts · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
+
+---
