@@ -32,3 +32,4 @@ Fight 1 (Sir Nugget vs Toastzilla) should go out before Part 1, which continues 
 | Tue 8 Dec | [v23_search_gifts.mp4](videos/v23_search_gifts.mp4) | What if | What If Your Gifts Came From Your Search History? 🎁🔍 |
 | Sat 12 Dec | [v24_fight3.mp4](videos/v24_fight3.mp4) | Who would win | Corn Pirate vs Lawnmower Moose: Who Wins? 🌽🦌 |
 | Sun 13 Dec | [v25_snow_facts.mp4](videos/v25_snow_facts.mp4) | Cursed facts | 100% Real Facts About Snow Days (not real) ❄️ |
+| Mon 14 Dec | [v26_pov_xmas_wifi.mp4](videos/v26_pov_xmas_wifi.mp4) | POV | POV: You're the Wi-Fi on Christmas Morning 📶🎄 |

@@ -26,3 +26,21 @@ function drawGlasses(ctx, hx, hy, r) { for (const s of [-1, 1]) { circle(ctx, hx
 // rooms
 function room(ctx, cam, o = {}) { applyCam(ctx, cam, 1); const fy = o.fy || 1250; const g = ctx.createLinearGradient(0, -600, 0, fy); g.addColorStop(0, o.wall || '#ffd36b'); g.addColorStop(1, o.wall2 || o.wall || '#ffb347'); ctx.fillStyle = g; ctx.fillRect(-1500, -1500, 4080, fy + 1500); ctx.fillStyle = 'rgba(255,255,255,.12)'; for (let x = -1500; x < 2600; x += 150) ctx.fillRect(x, -1500, 64, fy + 1500); const f = ctx.createLinearGradient(0, fy, 0, fy + 900); f.addColorStop(0, o.floor || '#c98a52'); f.addColorStop(1, o.floor2 || '#8a5a34'); ctx.fillStyle = f; ctx.fillRect(-1500, fy, 4080, 1500); line(ctx, -1500, fy, 2600, fy, 6); if (o.window) { const [x, y, s] = o.window; ctx.save(); ctx.translate(x, y); ctx.scale(s || 1, s || 1); rrect(ctx, -140, -150, 280, 300, 10); fillStroke(ctx, '#fff7e6', 9); rrect(ctx, -118, -128, 236, 256, 4); ctx.fillStyle = o.night ? '#1d2550' : '#9fdcff'; ctx.fill(); line(ctx, 0, -128, 0, 128, 7, '#fff7e6'); line(ctx, -118, 0, 118, 0, 7, '#fff7e6'); ctx.restore(); } }
 function outdoors(ctx, cam, o = {}) { applyCam(ctx, cam, .2); const g = ctx.createLinearGradient(0, -600, 0, 1100); g.addColorStop(0, o.sky1 || '#4fb4f0'); g.addColorStop(1, o.sky2 || '#d9f2ff'); ctx.fillStyle = g; ctx.fillRect(-1500, -1500, 4080, 3000); if (!o.noClouds) { drawCloud(ctx, 200, 300, 100, 1); drawCloud(ctx, 850, 200, 80, 2); } applyCam(ctx, cam, 1); ctx.fillStyle = o.ground || '#5fb04a'; ctx.fillRect(-1500, o.gy || 1150, 4080, 1500); line(ctx, -1500, o.gy || 1150, 2600, o.gy || 1150, 6); }
+// ---------- characters.md ----------
+// Wi-Fi Wendy: a router with spider legs and antenna hair; o.bars (0-5), o.off, o.ledCol
+function wendy(ctx, o) {
+  const t = o.t, s = o.s, fl = o.flip || 1, sq = (o.sq || 1) * (1 + breathe(t, 2));
+  ctx.save(); ctx.translate(o.x, o.y); if (o.shadow !== false) { ellipse(ctx, 0, 0, s * .4, s * .05); ctx.fillStyle = 'rgba(40,20,10,.22)'; ctx.fill(); }
+  ctx.rotate(o.rot || 0); ctx.scale(s * fl, s * sq);
+  for (let i = 0; i < 4; i++) for (const sd of [-1, 1]) { const x0 = sd * (.12 + i * .07), k = Math.sin(t * 9 + i + sd) * .03 * (o.walk || 0); ctx.beginPath(); ctx.moveTo(x0, -.32); ctx.quadraticCurveTo(sd * (.3 + i * .09), -.5 + k, sd * (.26 + i * .1), 0); ctx.lineWidth = .026; ctx.strokeStyle = INK; ctx.lineCap = 'round'; ctx.stroke(); }
+  for (const sd of [-1, 1]) { const tip = [sd * (.42 + Math.sin(t * 2 + sd) * .03), -1.12]; ctx.beginPath(); ctx.moveTo(sd * .22, -.6); ctx.quadraticCurveTo(sd * .32, -.95, tip[0], tip[1]); ctx.lineWidth = .04; ctx.strokeStyle = INK; ctx.stroke(); circle(ctx, tip[0], tip[1], .045); ctx.fillStyle = o.off ? '#5a4a60' : '#ff6fae'; ctx.fill(); }
+  rrect(ctx, -.44, -.64, .88, .34, .09); fillStroke(ctx, '#3a3445', .02);
+  ctx.save(); rrect(ctx, -.44, -.64, .88, .34, .09); ctx.clip(); ctx.fillStyle = 'rgba(255,255,255,.14)'; ctx.fillRect(-.44, -.64, .88, .08); ctx.restore();
+  const bars = o.off ? 0 : (o.bars != null ? o.bars : 5);
+  for (let i = 0; i < 5; i++) { circle(ctx, -.28 + i * .14, -.36, .024); ctx.fillStyle = i < bars ? (o.ledCol || (bars <= 1 ? '#ff4d4d' : '#2fdc6a')) : '#4a4450'; ctx.fill(); }
+  // face on a light screen panel so it reads at any size
+  rrect(ctx, -.2, -.62, .4, .2, .05); ctx.fillStyle = o.off ? '#2a2630' : '#e9f6ff'; ctx.fill();
+  if (!o.off) { ctx.save(); ctx.translate(0, -.53); ctx.scale(.62, .62); drawFace(ctx, 0, 0, .2, Object.assign({ eyes: 'smug', mouth: 'smirk', blink: blinkAt(t, 2) }, o.face || {}), { t }); ctx.restore(); }
+  ctx.restore();
+}
+function grandpaHair(ctx, hx, hy, r) { for (const sd of [-1, 1]) { ellipse(ctx, hx + sd * r * .95, hy - r * .1, r * .22, r * .35); fillStroke(ctx, '#e8eef2', r * .05); } }

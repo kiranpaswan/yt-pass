@@ -722,3 +722,28 @@ Do you flip your pajamas for a snow day? 🛌❄️ Drop a fake snow fact 👇
 Playlist: Cursed Facts · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
 
 ---
+
+## 30. POV: You're the Wi-Fi on Christmas Morning
+
+Video: [videos/v26_pov_xmas_wifi.mp4](videos/v26_pov_xmas_wifi.mp4) · Thumbnails: [vertical](thumbnails/v26_pov_xmas_wifi_vertical.png), [16:9](thumbnails/v26_pov_xmas_wifi_16x9.png)
+
+**Title**
+```
+POV: You're the Wi-Fi on Christmas Morning 📶🎄
+```
+
+**Description**
+```
+7 AM. 14 new devices. Grandpa's phone wants to update 47 times. Then Dad unplugs you and plugs you back in. 📶
+Wi-Fi Wendy has feelings, Greg.
+#shorts #pov #christmas #wifi #funny
+```
+
+**Pinned comment**
+```
+How many new devices hit YOUR Wi-Fi on Christmas morning? 📱👇
+```
+
+Playlist: POV · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
+
+---

@@ -9,7 +9,7 @@ import sys,re
 d=sys.argv[1]
 m=open(d+'/main.js').read()
 m=m.replace("ctx.translate(540, 1345)","ctx.translate(540, 1640)")
-m=m.replace(r"replace(/[-–—]/g, ' ').replace(/[^\p{L}\p{N}% ]/gu, '')", r"replace(/[–—]/g, ' ').replace(/[^\p{L}\p{N}%.:\/\-' ]/gu, '').replace(/-(?!\d)/g, ' ').replace(/\.(?!\d)/g, '')")
+m='\n'.join(("const capText = s => s.toLowerCase().replace(/[\\u2013\\u2014]/g, ' ').replace(/[^\\p{L}\\p{N}%.:\\/\\-' ]/gu, '').replace(/ - /g, ' ').replace(/\\.(?!\\d)/g, '').replace(/\\s+/g, ' ').trim();" if l.startswith('const capText') else l) for l in m.split('\n'))
 open(d+'/main.js','w').write(m)
 h=open(d+'/index.html').read()
 h=h.replace('<script src="env.js"></script>','<script src="env.js"></script><script src="amp.js"></script><script src="talk.js"></script><script src="kit.js"></script>')
