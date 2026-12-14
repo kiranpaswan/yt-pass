@@ -38,6 +38,7 @@ Short vertical videos (1080x1920) for YouTube Shorts / Reels / TikTok.
 | [v24_fight3.mp4](videos/v24_fight3.mp4) | Who would win | Who Would Win, Fight 3: Captain Cornhole vs Moose Mower | 29 s | [vertical](thumbnails/v24_fight3_vertical.png) | [title + description](uploads/v24_fight3.md) |
 | [v25_snow_facts.mp4](videos/v25_snow_facts.mp4) | Cursed facts, documentary voice | 100% Real Facts About Snow Days (not real) | 29 s | [vertical](thumbnails/v25_snow_facts_vertical.png) | [title + description](uploads/v25_snow_facts.md) |
 | [v26_pov_xmas_wifi.mp4](videos/v26_pov_xmas_wifi.mp4) | POV first-person comedy | POV: You're the Wi-Fi on Christmas Morning | 26 s | [vertical](thumbnails/v26_pov_xmas_wifi_vertical.png) | [title + description](uploads/v26_pov_xmas_wifi.md) |
+| [v27_gift_scale_quiz.mp4](videos/v27_gift_scale_quiz.mp4) | Brain rot quiz | Quiz: Which Gift Is the Heaviest? (answer: green) | 26 s | [vertical](thumbnails/v27_gift_scale_quiz_vertical.png) | [title + description](uploads/v27_gift_scale_quiz.md) |
 
 ## Channel
 - Name: **Zero IQ Club**

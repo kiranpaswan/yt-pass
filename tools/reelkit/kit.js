@@ -44,3 +44,22 @@ function wendy(ctx, o) {
   ctx.restore();
 }
 function grandpaHair(ctx, hx, hy, r) { for (const sd of [-1, 1]) { ellipse(ctx, hx + sd * r * .95, hy - r * .1, r * .22, r * .35); fillStroke(ctx, '#e8eef2', r * .05); } }
+// Grandma Gigabyte: a floppy disk grandma with glasses, gray bun and a knitting needle (o.knit)
+function granny(ctx, o) {
+  const t = o.t, s = o.s, fl = o.flip || 1, sq = (o.sq || 1) * (1 + breathe(t, 5));
+  ctx.save(); ctx.translate(o.x, o.y); if (o.shadow !== false) { ellipse(ctx, 0, 0, s * .3, s * .05); ctx.fillStyle = 'rgba(40,20,10,.22)'; ctx.fill(); }
+  ctx.rotate(o.rot || 0); ctx.scale(s * fl, s * sq); ctx.rotate(o.lean || 0);
+  const legs = o.legs || { L: [.1, -.05], R: [.1, -.05] };
+  for (const [k, sd] of [['L', -1], ['R', 1]]) { const p = limbPts(sd * .1, -.28, sd, legs[k][0], legs[k][1], .14, .13); ctx.beginPath(); ctx.moveTo(...p[0]); ctx.lineTo(...p[1]); ctx.lineTo(...p[2]); ctx.lineWidth = .034; ctx.strokeStyle = INK; ctx.lineCap = 'round'; ctx.stroke(); ellipse(ctx, p[2][0] + sd * .025, p[2][1], .05, .025); ctx.fillStyle = INK; ctx.fill(); }
+  rrect(ctx, -.3, -.92, .6, .66, .05); fillStroke(ctx, '#3f78c9', .02);
+  rrect(ctx, -.16, -.92, .32, .2, .02); fillStroke(ctx, '#c9cfd6', .015); rrect(ctx, .04, -.89, .07, .14, .01); fillStroke(ctx, '#3f78c9', .01);
+  rrect(ctx, -.22, -.5, .44, .22, .02); fillStroke(ctx, '#f6f3ea', .015); for (let i = 0; i < 3; i++) line(ctx, -.18, -.44 + i * .06, .18, -.44 + i * .06, .008, '#c9cfd6');
+  // head
+  const hy = -1.08; circle(ctx, 0, hy, .17); fillStroke(ctx, '#f3e9da', .02);
+  ctx.beginPath(); ctx.arc(0, hy - .01, .18, Math.PI + .2, -.2); ctx.closePath(); fillStroke(ctx, '#d9d9e0', .018); circle(ctx, 0, hy - .2, .07); fillStroke(ctx, '#d9d9e0', .016);
+  ctx.save(); ctx.translate(0, hy + .02); ctx.scale(.85, .85); drawFace(ctx, 0, 0, .2, Object.assign({ eyes: 'happy', mouth: 'smile', blink: blinkAt(t, 5) }, o.face || {}), { t }); ctx.restore();
+  for (const sd of [-1, 1]) { circle(ctx, sd * .065, hy + .01, .05); ctx.lineWidth = .012; ctx.strokeStyle = INK; ctx.stroke(); } line(ctx, -.016, hy + .01, .016, hy + .01, .01);
+  const arms = o.arms || { L: [.9, -1.6], R: [.9, -1.6] };
+  for (const [k, sd] of [['L', -1], ['R', 1]]) { let a1, a2; if (arms[k].ik) [a1, a2] = ik(sd, sd * .3, -.62, arms[k].ik[0], arms[k].ik[1], .15, .14, arms[k].bend || 1); else [a1, a2] = arms[k]; const p = limbPts(sd * .3, -.62, sd, a1, a2, .15, .14); ctx.beginPath(); ctx.moveTo(...p[0]); ctx.lineTo(...p[1]); ctx.lineTo(...p[2]); ctx.lineWidth = .03; ctx.strokeStyle = INK; ctx.stroke(); mitt(ctx, k, p[2], null, sd); if (o.knit && k === 'R') { line(ctx, p[2][0], p[2][1], p[2][0] - .1, p[2][1] - .2, .014, '#8a5a34'); circle(ctx, p[2][0] - .02, p[2][1] + .06, .05); ctx.fillStyle = '#e0392f'; ctx.fill(); } }
+  ctx.restore();
+}

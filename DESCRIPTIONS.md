@@ -747,3 +747,28 @@ How many new devices hit YOUR Wi-Fi on Christmas morning? 📱👇
 Playlist: POV · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
 
 ---
+
+## 31. Quiz: Which Gift Is the Heaviest? (answer: green)
+
+Video: [videos/v27_gift_scale_quiz.mp4](videos/v27_gift_scale_quiz.mp4) · Thumbnails: [vertical](thumbnails/v27_gift_scale_quiz_vertical.png), [16:9](thumbnails/v27_gift_scale_quiz_16x9.png)
+
+**Title**
+```
+Only 1% Can Find the Heaviest Gift 🎁⚖️
+```
+
+**Description**
+```
+Three scales. Four gifts. Which one is the heaviest? Answer at the end. 🎁
+Grandma Gigabyte explains it step by step.
+#shorts #quiz #brainteaser #christmas #puzzle
+```
+
+**Pinned comment**
+```
+Be honest: did you say red? 😅 Which color did you pick?
+```
+
+Playlist: Quizzes · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
+
+---
