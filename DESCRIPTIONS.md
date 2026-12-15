@@ -772,3 +772,28 @@ Be honest: did you say red? 😅 Which color did you pick?
 Playlist: Quizzes · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
 
 ---
+
+## 32. Zero IQ Club: The Kitchen Wars, Part 6 (The Cookie Heist)
+
+Video: [videos/v28_kitchen_wars_6.mp4](videos/v28_kitchen_wars_6.mp4) · Thumbnails: [vertical](thumbnails/v28_kitchen_wars_6_vertical.png), [16:9](thumbnails/v28_kitchen_wars_6_16x9.png)
+
+**Title**
+```
+The Kitchen Wars Part 6: The Cookie Heist 🍪🎄
+```
+
+**Description**
+```
+Cookies for Santa. Toastzilla wants them. Sir Nugget swears to protect them. Then the lights go out... 🍪
+Who ate the cookies? Part 7 tomorrow.
+#shorts #animation #christmas #funny #cartoon
+```
+
+**Pinned comment**
+```
+Who ate the cookies? 🍪 Nugget, Toastzilla or Monk? Wrong answers only 👇
+```
+
+Playlist: The Kitchen Wars · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
+
+---

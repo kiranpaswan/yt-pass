@@ -39,6 +39,7 @@ Short vertical videos (1080x1920) for YouTube Shorts / Reels / TikTok.
 | [v25_snow_facts.mp4](videos/v25_snow_facts.mp4) | Cursed facts, documentary voice | 100% Real Facts About Snow Days (not real) | 29 s | [vertical](thumbnails/v25_snow_facts_vertical.png) | [title + description](uploads/v25_snow_facts.md) |
 | [v26_pov_xmas_wifi.mp4](videos/v26_pov_xmas_wifi.mp4) | POV first-person comedy | POV: You're the Wi-Fi on Christmas Morning | 26 s | [vertical](thumbnails/v26_pov_xmas_wifi_vertical.png) | [title + description](uploads/v26_pov_xmas_wifi.md) |
 | [v27_gift_scale_quiz.mp4](videos/v27_gift_scale_quiz.mp4) | Brain rot quiz | Quiz: Which Gift Is the Heaviest? (answer: green) | 26 s | [vertical](thumbnails/v27_gift_scale_quiz_vertical.png) | [title + description](uploads/v27_gift_scale_quiz.md) |
+| [v28_kitchen_wars_6.mp4](videos/v28_kitchen_wars_6.mp4) | Soap opera episode | Zero IQ Club: The Kitchen Wars, Part 6 (The Cookie Heist) | 25 s | [vertical](thumbnails/v28_kitchen_wars_6_vertical.png) | [title + description](uploads/v28_kitchen_wars_6.md) |
 
 ## Channel
 - Name: **Zero IQ Club**
