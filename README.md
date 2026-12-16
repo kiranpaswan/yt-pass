@@ -40,6 +40,7 @@ Short vertical videos (1080x1920) for YouTube Shorts / Reels / TikTok.
 | [v26_pov_xmas_wifi.mp4](videos/v26_pov_xmas_wifi.mp4) | POV first-person comedy | POV: You're the Wi-Fi on Christmas Morning | 26 s | [vertical](thumbnails/v26_pov_xmas_wifi_vertical.png) | [title + description](uploads/v26_pov_xmas_wifi.md) |
 | [v27_gift_scale_quiz.mp4](videos/v27_gift_scale_quiz.mp4) | Brain rot quiz | Quiz: Which Gift Is the Heaviest? (answer: green) | 26 s | [vertical](thumbnails/v27_gift_scale_quiz_vertical.png) | [title + description](uploads/v27_gift_scale_quiz.md) |
 | [v28_kitchen_wars_6.mp4](videos/v28_kitchen_wars_6.mp4) | Soap opera episode | Zero IQ Club: The Kitchen Wars, Part 6 (The Cookie Heist) | 25 s | [vertical](thumbnails/v28_kitchen_wars_6_vertical.png) | [title + description](uploads/v28_kitchen_wars_6.md) |
+| [v29_kitchen_wars_7.mp4](videos/v29_kitchen_wars_7.mp4) | Soap opera episode | Zero IQ Club: The Kitchen Wars, Part 7 (Who Ate the Cookies?) | 25 s | [vertical](thumbnails/v29_kitchen_wars_7_vertical.png) | [title + description](uploads/v29_kitchen_wars_7.md) |
 
 ## Channel
 - Name: **Zero IQ Club**

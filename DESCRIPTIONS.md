@@ -797,3 +797,28 @@ Who ate the cookies? 🍪 Nugget, Toastzilla or Monk? Wrong answers only 👇
 Playlist: The Kitchen Wars · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
 
 ---
+
+## 33. Zero IQ Club: The Kitchen Wars, Part 7 (Who Ate the Cookies?)
+
+Video: [videos/v29_kitchen_wars_7.mp4](videos/v29_kitchen_wars_7.mp4) · Thumbnails: [vertical](thumbnails/v29_kitchen_wars_7_vertical.png), [16:9](thumbnails/v29_kitchen_wars_7_16x9.png)
+
+**Title**
+```
+The Kitchen Wars Part 7: Who Ate the Cookies? 🍪🥛
+```
+
+**Description**
+```
+Sir Nugget was framed. Microwave Monk recorded everything at 2 AM... and the cookie thief is not who you think. 🍪
+Milk and cookies. It's tradition.
+#shorts #animation #christmas #funny #cartoon
+```
+
+**Pinned comment**
+```
+Did you guess the milk? 🥛 Who should the next villain be? 👇
+```
+
+Playlist: The Kitchen Wars · Publish: 18:00 to 21:00 German time (12:00 to 15:00 US Eastern)
+
+---

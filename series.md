@@ -14,8 +14,7 @@ Numbered Part 1, Part 2, ... Each part 20 to 40 s, ends on a cliffhanger, starts
 | 4 (new arc: The Leftovers) | Nov 28, the night after Thanksgiving: the fridge opens and Lord Leftover (the turkey, foil cape, plastic-wrap crown) moves in, takes the top shelf and pushes the milk to the back. Ketchup likes him. Sir Nugget panics; Monk warns that leftovers get stronger when reheated. Toastzilla plugs back in. | Toastzilla: "Did somebody say... turkey sandwich?" Who rules the fridge? Part 5 tomorrow. |
 | 5 (finale of The Leftovers) | Toastzilla comes for a turkey sandwich. Lord Leftover orders Ketchup to defend him, but the ketchup sizzles off Toastzilla's hot chrome. Monk lures Lord Leftover into the microwave ("Want to get stronger? Step inside"), but reheated turkey doesn't get stronger, it gets dry. He crawls off begging for gravy. | The milk takes back the top shelf and the crown. "The end, for now." |
 | 6 (new arc: The Cookie Heist) | Dec 24: cookies are left out for Santa. Toastzilla wants them, Sir Nugget swears to protect them, and Microwave Monk guards the plate ("Ding. Nobody touches the cookies"). The lights go out; crunching in the dark. Lights on: the plate is empty and Sir Nugget is covered in crumbs. | Nugget: "Wait. I can explain!" Who ate the cookies? Part 7 tomorrow. |
-
-NEXT UP: The Kitchen Wars, Part 7 (who really ate the cookies? Nugget is framed; reveal the real thief)
+| 7 (finale of The Cookie Heist) | Nugget swears he was asleep; Toastzilla calls him "crumb boy". Monk recorded everything: the 2 AM footage shows The Milk dunking every cookie, then sprinkling crumbs on sleeping Nugget to frame him. The Milk: "Milk and cookies. It's tradition, peasants." | Arc ends: "The end, for now." |
 
 ## Tournament: "Who would win"
 Each fight ends with "Comment who fights next". Next fight = the most-requested matchup if the creator writes it here, otherwise pick one.

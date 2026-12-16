@@ -35,3 +35,4 @@ Fight 1 (Sir Nugget vs Toastzilla) should go out before Part 1, which continues 
 | Mon 14 Dec | [v26_pov_xmas_wifi.mp4](videos/v26_pov_xmas_wifi.mp4) | POV | POV: You're the Wi-Fi on Christmas Morning 📶🎄 |
 | Tue 15 Dec | [v27_gift_scale_quiz.mp4](videos/v27_gift_scale_quiz.mp4) | Quiz | Only 1% Can Find the Heaviest Gift 🎁⚖️ |
 | Wed 16 Dec | [v28_kitchen_wars_6.mp4](videos/v28_kitchen_wars_6.mp4) | Soap opera | The Kitchen Wars Part 6: The Cookie Heist 🍪🎄 |
+| Thu 17 Dec | [v29_kitchen_wars_7.mp4](videos/v29_kitchen_wars_7.mp4) | Soap opera | The Kitchen Wars Part 7: Who Ate the Cookies? 🍪🥛 |

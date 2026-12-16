@@ -108,3 +108,15 @@ function monk(ctx, o) {
   _arms2(ctx, o, -.5, .5, .12, .11, { L: [1.2, -1.9], R: [1.2, -1.9] });
   ctx.restore();
 }
+// The Milk (King of the Fridge): a milk carton with a plastic-wrap crown
+function milkKing(ctx, o) {
+  _start(ctx, o, 9); const t = o.t;
+  _legs2(ctx, o, -.12, .09, .1, .09, .028);
+  rrect(ctx, -.22, -.82, .44, .72, .03); fillStroke(ctx, '#fff', .02); path(ctx, [[-.22, -.82], [0, -1.02], [.22, -.82]]); fillStroke(ctx, '#2f63c9', .02);
+  ctx.fillStyle = '#2f63c9'; ctx.fillRect(-.22, -.34, .44, .1); text(ctx, 'MILK', 0, -.29, .07, '#fff', INK, 0);
+  ctx.save(); ctx.translate(0, -.58); drawFace(ctx, 0, 0, .2, _f(o, { eyes: 'smug', mouth: 'smirk' }), { t }); ctx.restore();
+  if (o.crown !== false) { path(ctx, [[-.16, -1.0], [-.13, -1.17], [-.05, -1.07], [0, -1.2], [.05, -1.07], [.13, -1.17], [.16, -1.0]]); fillStroke(ctx, '#ffd23a', .014); }
+  const h = _arms2(ctx, o, -.55, .22, .12, .11, { L: [.35, -.15], R: [.35, -.15] });
+  if (o.cookie) { const [x, y] = h.R[2]; circle(ctx, x + .03, y - .03, .07); fillStroke(ctx, '#d99a5b', .012); }
+  ctx.restore();
+}

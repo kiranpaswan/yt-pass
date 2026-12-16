@@ -18,6 +18,7 @@ Voices are Kokoro voices; keep each character's voice the same in every video.
 | 10 | **Captain Cornhole** | A corn cob pirate sailing a cornhole board | `am_santa` (jolly) | Kernel cannon: pops a storm of popcorn | Loud, loyal, cannot aim |
 | 11 | **Ketchup** | A squeeze bottle with attitude, lives in the fridge door | `af_bella` | One squirt and any nugget is "sauced" | Smug schemer, Sir Nugget's greatest fear |
 | 12 | **Lord Leftover** | The Thanksgiving turkey, now a leftover: foil cape, plastic-wrap crown | `am_adam` | Gets stronger every time he is reheated | Pompous, calls everyone "peasants", claims the top shelf |
+| 13 | **The Milk** | A milk carton with a plastic-wrap crown, "King of the Fridge" since The Kitchen Wars Part 5 | `af_kore` | Dunks anything into itself; cookies never survive | Quiet, smug, calls everyone "peasants" (learned it from Lord Leftover) |
 
 ## Rivalries and storylines to reuse
 - **Toastzilla vs Microwave Monk:** the Kitchen Appliance War.
